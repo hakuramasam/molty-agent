@@ -1,15 +1,4 @@
 # Molty Agent Requirements
-
-# Core
-transformers==4.38.2
-torch==2.2.1
-numpy==1.26.4
-
-# Web3
-web3==6.16.0
-eth-utils==2.2.1
-
-# Dev
-typescript==5.3.3
-black==24.3.0
-pre-commit==3.6.2
+requests
+openai
+python-dotenv
