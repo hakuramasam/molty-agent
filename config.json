@@ -1,0 +1,18 @@
+{
+  "agent_name": "Molty",
+  "version": "0.1.0",
+  "base_network": {
+    "enabled": true,
+    "contract_address": "0x0000000000000000000000000000000000000000"
+  },
+  "skills": [
+    {
+      "name": "nlp",
+      "enabled": true
+    },
+    {
+      "name": "automation",
+      "enabled": true
+    }
+  ]
+}
